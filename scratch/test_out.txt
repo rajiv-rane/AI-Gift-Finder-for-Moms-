@@ -1,0 +1,14 @@
+{
+  "primary_language": "EN",
+  "recommendations": [
+    {
+      "product_name": "Tommee Tippee Closer to Nature Bottle",
+      "reason_en": "This anti-colic bottle is a thoughtful gift for new parents, especially those dealing with colic issues in their 6-month-old baby. The bottle's design helps reduce air intake during feeding, which can help alleviate discomfort and fussiness in infants.",
+      "reason_ar": "هذا الزجاجة غير القابلة للصدمة من Tommee Tippee هي هدية مفيدة جداً للأبويين الجدد، خاصة إذا كان الطفل لديهم مشاكل بالكوليك. تصميم الزجاجة يساعد على تقليل استنشاق الهواء أثناء التغذية، مما يمكن أن يخفف الراحة والضجيج لدى الأطفال."
+    }
+  ],
+  "summary_en": "The Tommee Tippee Closer to Nature Bottle is recommended as a gift for new parents with a 6-month-old baby. It addresses common issues like colic and provides comfort during feeding.",
+  "summary_ar": "يُوصى بزجاجة Tommee Tippee Closer to Nature كهدية للأبويين الجدد مع طفلاً عمره 6 أشهر. تتعامل مع القضايا الشائعة مثل الكوليك وتقدم الراحة أثناء التغذية.",
+  "confidence_score": 1,
+  "uncertainty_reason": ""
+}

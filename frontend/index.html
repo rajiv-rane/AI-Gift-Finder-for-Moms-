@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mumzworld Gift Finder</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="background-orbs">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+    </div>
+
+    <main class="container">
+        <header>
+            <h1>Gift Finder for Moms</h1>
+            <p>Find thoughtful gifts in English or Arabic.</p>
+        </header>
+
+        <section class="search-section">
+            <div class="input-group">
+                <textarea id="queryInput" placeholder="e.g. thoughtful gift for a friend with a 6-month-old, under 200 AED..."></textarea>
+                <button id="searchBtn">
+                    <span class="btn-text">Discover</span>
+                    <div class="loader" id="btnLoader" style="display: none;"></div>
+                </button>
+            </div>
+        </section>
+
+        <section id="resultsSection" class="results-container" style="display: none;">
+            <div class="summary-card glass">
+                <div class="lang-pill">Summary</div>
+                <div id="confidenceBadge" class="confidence-badge"></div>
+                <p id="summaryEn" class="summary-text en"></p>
+                <p id="summaryAr" class="summary-text ar"></p>
+            </div>
+
+            <h3 class="recommendations-title">Recommended Products</h3>
+            <div id="productsGrid" class="products-grid">
+                <!-- Product cards will be injected here -->
+            </div>
+        </section>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>

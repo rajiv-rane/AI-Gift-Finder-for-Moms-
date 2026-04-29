@@ -1,0 +1,433 @@
+[
+  {
+    "id": "p_001",
+    "name": "Mustela Gentle Cleansing Gel",
+    "category": "Baby Skincare",
+    "price": 12.99,
+    "age_range": "0-2 years",
+    "description": "Tear-free cleansing gel for hair and body.",
+    "tags": ["skincare", "bath", "gentle"]
+  },
+  {
+    "id": "p_002",
+    "name": "Aveeno Baby Daily Moisture Lotion",
+    "category": "Baby Skincare",
+    "price": 9.50,
+    "age_range": "0-3 years",
+    "description": "Nourishing, non-greasy baby lotion with natural oatmeal.",
+    "tags": ["skincare", "lotion", "moisturizing"]
+  },
+  {
+    "id": "p_003",
+    "name": "Sudocrem Antiseptic Healing Cream",
+    "category": "Baby Skincare",
+    "price": 8.00,
+    "age_range": "0-2 years",
+    "description": "Effective treatment for diaper rash and minor skin conditions.",
+    "tags": ["skincare", "diaper rash", "healing"]
+  },
+  {
+    "id": "p_004",
+    "name": "Earth Mama Organic Nipple Butter",
+    "category": "Baby Skincare",
+    "price": 14.99,
+    "age_range": "Maternity",
+    "description": "Soothing, organic butter for nursing mothers.",
+    "tags": ["maternity", "skincare", "nursing"]
+  },
+  {
+    "id": "p_005",
+    "name": "Burt's Bees Baby Nourishing Baby Oil",
+    "category": "Baby Skincare",
+    "price": 11.00,
+    "age_range": "0-1 year",
+    "description": "Gentle baby oil rich in antioxidants and vitamins.",
+    "tags": ["skincare", "oil", "massage"]
+  },
+  {
+    "id": "p_006",
+    "name": "Johnson's Baby Powder",
+    "category": "Baby Skincare",
+    "price": 4.50,
+    "age_range": "0-3 years",
+    "description": "Classic powder to keep baby's skin soft and dry.",
+    "tags": ["skincare", "powder", "gentle"]
+  },
+  {
+    "id": "p_007",
+    "name": "Cetaphil Baby Wash & Shampoo",
+    "category": "Baby Skincare",
+    "price": 10.99,
+    "age_range": "0-2 years",
+    "description": "Tear-free wash that cleanses without drying.",
+    "tags": ["skincare", "bath", "shampoo"]
+  },
+  {
+    "id": "p_008",
+    "name": "Weleda Calendula Diaper Care",
+    "category": "Baby Skincare",
+    "price": 13.50,
+    "age_range": "0-2 years",
+    "description": "Natural diaper cream with organic calendula.",
+    "tags": ["skincare", "diaper rash", "natural"]
+  },
+  {
+    "id": "p_009",
+    "name": "Babyganics Foaming Hand Sanitizer",
+    "category": "Baby Skincare",
+    "price": 6.99,
+    "age_range": "All Ages",
+    "description": "Alcohol-free foaming hand sanitizer.",
+    "tags": ["skincare", "hygiene", "sanitizer"]
+  },
+  {
+    "id": "p_010",
+    "name": "Aquaphor Baby Healing Ointment",
+    "category": "Baby Skincare",
+    "price": 15.00,
+    "age_range": "0-3 years",
+    "description": "Multi-purpose healing ointment for baby's sensitive skin.",
+    "tags": ["skincare", "ointment", "healing"]
+  },
+  {
+    "id": "p_011",
+    "name": "Palmer's Cocoa Butter Stretch Marks Lotion",
+    "category": "Baby Skincare",
+    "price": 8.99,
+    "age_range": "Maternity",
+    "description": "Massage lotion for stretch marks during and after pregnancy.",
+    "tags": ["maternity", "skincare", "lotion"]
+  },
+  {
+    "id": "p_012",
+    "name": "Sebamed Baby Bubble Bath",
+    "category": "Baby Skincare",
+    "price": 14.50,
+    "age_range": "0-2 years",
+    "description": "Gentle bubble bath that protects delicate skin.",
+    "tags": ["skincare", "bath", "bubbles"]
+  },
+  {
+    "id": "p_013",
+    "name": "Sophie la Girafe Teething Toy",
+    "category": "Toys",
+    "price": 25.00,
+    "age_range": "0-1 year",
+    "description": "100% natural rubber teether.",
+    "tags": ["toys", "teething", "natural"]
+  },
+  {
+    "id": "p_014",
+    "name": "Fisher-Price Deluxe Kick & Play Piano Gym",
+    "category": "Toys",
+    "price": 45.00,
+    "age_range": "0-1 year",
+    "description": "Interactive play mat with piano.",
+    "tags": ["toys", "activity gym", "music"]
+  },
+  {
+    "id": "p_015",
+    "name": "LEGO DUPLO Creative Play Classic Brick Box",
+    "category": "Toys",
+    "price": 30.00,
+    "age_range": "1.5-3 years",
+    "description": "Large building blocks for toddlers.",
+    "tags": ["toys", "building", "toddler"]
+  },
+  {
+    "id": "p_016",
+    "name": "VTech Sit-to-Stand Learning Walker",
+    "category": "Toys",
+    "price": 35.00,
+    "age_range": "9-36 months",
+    "description": "Interactive learning walker.",
+    "tags": ["toys", "walker", "educational"]
+  },
+  {
+    "id": "p_017",
+    "name": "Jellycat Bashful Bunny Stuffed Animal",
+    "category": "Toys",
+    "price": 22.50,
+    "age_range": "0+ years",
+    "description": "Soft plush bunny toy.",
+    "tags": ["toys", "plush", "soft"]
+  },
+  {
+    "id": "p_018",
+    "name": "Skip Hop Explore & More Activity Center",
+    "category": "Toys",
+    "price": 120.00,
+    "age_range": "4+ months",
+    "description": "3-stage activity center that grows with baby.",
+    "tags": ["toys", "activity center", "development"]
+  },
+  {
+    "id": "p_019",
+    "name": "Manhattan Toy Skwish Classic Rattle",
+    "category": "Toys",
+    "price": 16.00,
+    "age_range": "0-1 year",
+    "description": "Wooden rattle and teething toy.",
+    "tags": ["toys", "rattle", "wooden"]
+  },
+  {
+    "id": "p_020",
+    "name": "Baby Einstein Musical Toy",
+    "category": "Toys",
+    "price": 9.99,
+    "age_range": "3-36 months",
+    "description": "Take along tunes musical toy.",
+    "tags": ["toys", "music", "portable"]
+  },
+  {
+    "id": "p_021",
+    "name": "Melissa & Doug Shape Sorting Cube",
+    "category": "Toys",
+    "price": 18.00,
+    "age_range": "2-4 years",
+    "description": "Classic wooden shape sorter toy.",
+    "tags": ["toys", "wooden", "educational"]
+  },
+  {
+    "id": "p_022",
+    "name": "Fat Brain Toys Dimpl",
+    "category": "Toys",
+    "price": 12.95,
+    "age_range": "10+ months",
+    "description": "Sensory toy with silicone bubbles.",
+    "tags": ["toys", "sensory", "toddler"]
+  },
+  {
+    "id": "p_023",
+    "name": "Oball Classic Ball",
+    "category": "Toys",
+    "price": 6.99,
+    "age_range": "0+ years",
+    "description": "Easy to grasp ball for infants.",
+    "tags": ["toys", "ball", "motor skills"]
+  },
+  {
+    "id": "p_024",
+    "name": "Nuby Ice Gel Teether Keys",
+    "category": "Toys",
+    "price": 5.99,
+    "age_range": "3+ months",
+    "description": "Cooling teether keys to soothe gums.",
+    "tags": ["toys", "teething", "cooling"]
+  },
+  {
+    "id": "p_025",
+    "name": "Sassy Developmental Bumpy Ball",
+    "category": "Toys",
+    "price": 10.50,
+    "age_range": "0-3 years",
+    "description": "Brightly colored bumpy ball for tactile development.",
+    "tags": ["toys", "ball", "sensory"]
+  },
+  {
+    "id": "p_026",
+    "name": "Dr. Brown's Natural Flow Bottles",
+    "category": "Feeding Products",
+    "price": 24.99,
+    "age_range": "0-6 months",
+    "description": "Anti-colic baby bottles.",
+    "tags": ["feeding", "bottles", "anti-colic"]
+  },
+  {
+    "id": "p_027",
+    "name": "Philips Avent Microwave Sterilizer",
+    "category": "Feeding Products",
+    "price": 18.00,
+    "age_range": "0-1 year",
+    "description": "Fast and easy bottle sterilizer.",
+    "tags": ["feeding", "sterilizer", "hygiene"]
+  },
+  {
+    "id": "p_028",
+    "name": "Munchkin Miracle 360 Trainer Cup",
+    "category": "Feeding Products",
+    "price": 13.99,
+    "age_range": "6+ months",
+    "description": "Spill-proof toddler sippy cup.",
+    "tags": ["feeding", "sippy cup", "toddler"]
+  },
+  {
+    "id": "p_029",
+    "name": "Haakaa Manual Breast Pump",
+    "category": "Feeding Products",
+    "price": 15.00,
+    "age_range": "Maternity",
+    "description": "Silicone manual breast pump.",
+    "tags": ["feeding", "maternity", "breastfeeding"]
+  },
+  {
+    "id": "p_030",
+    "name": "Bumbo Multi Seat with Tray",
+    "category": "Feeding Products",
+    "price": 55.00,
+    "age_range": "6-36 months",
+    "description": "Adjustable floor and booster seat.",
+    "tags": ["feeding", "high chair", "booster seat"]
+  },
+  {
+    "id": "p_031",
+    "name": "Tommee Tippee Closer to Nature Bottles",
+    "category": "Feeding Products",
+    "price": 20.00,
+    "age_range": "0-6 months",
+    "description": "Breast-like baby bottles.",
+    "tags": ["feeding", "bottles", "natural"]
+  },
+  {
+    "id": "p_032",
+    "name": "EZPZ Mini Mat Silicone Placemat",
+    "category": "Feeding Products",
+    "price": 22.50,
+    "age_range": "6+ months",
+    "description": "All-in-one silicone placemat and plate.",
+    "tags": ["feeding", "plate", "toddler"]
+  },
+  {
+    "id": "p_033",
+    "name": "BEABA Babycook Steam Cooker",
+    "category": "Feeding Products",
+    "price": 150.00,
+    "age_range": "6+ months",
+    "description": "Baby food maker and steamer.",
+    "tags": ["feeding", "baby food", "appliance"]
+  },
+  {
+    "id": "p_034",
+    "name": "Medela Pump in Style Breast Pump",
+    "category": "Feeding Products",
+    "price": 200.00,
+    "age_range": "Maternity",
+    "description": "Double electric breast pump.",
+    "tags": ["feeding", "maternity", "breastfeeding", "electric"]
+  },
+  {
+    "id": "p_035",
+    "name": "Lansinoh Breastmilk Storage Bags",
+    "category": "Feeding Products",
+    "price": 14.99,
+    "age_range": "Maternity",
+    "description": "Pre-sterilized breastmilk storage bags.",
+    "tags": ["feeding", "maternity", "storage"]
+  },
+  {
+    "id": "p_036",
+    "name": "Stokke Tripp Trapp High Chair",
+    "category": "Feeding Products",
+    "price": 269.00,
+    "age_range": "6 months+",
+    "description": "Adjustable wooden high chair that grows with the child.",
+    "tags": ["feeding", "high chair", "furniture"]
+  },
+  {
+    "id": "p_037",
+    "name": "OXO Tot Feeding Spoon Set",
+    "category": "Feeding Products",
+    "price": 8.00,
+    "age_range": "6+ months",
+    "description": "Silicone feeding spoons for babies.",
+    "tags": ["feeding", "utensils", "weaning"]
+  },
+  {
+    "id": "p_038",
+    "name": "Nuk Smooth Flow Pro Bottle",
+    "category": "Feeding Products",
+    "price": 15.50,
+    "age_range": "0-6 months",
+    "description": "Anti-colic bottle that adapts to baby's flow.",
+    "tags": ["feeding", "bottles", "anti-colic"]
+  },
+  {
+    "id": "p_039",
+    "name": "Pearhead Babyprints Wall Frame",
+    "category": "Gifts",
+    "price": 29.99,
+    "age_range": "0+ years",
+    "description": "Create and frame baby's handprint.",
+    "tags": ["gifts", "keepsake", "decor"]
+  },
+  {
+    "id": "p_040",
+    "name": "Hatch Rest Baby Sound Machine",
+    "category": "Gifts",
+    "price": 60.00,
+    "age_range": "0+ years",
+    "description": "Smart sound machine and night light.",
+    "tags": ["gifts", "nursery", "sleep"]
+  },
+  {
+    "id": "p_041",
+    "name": "Aden + Anais Muslin Swaddle Blankets",
+    "category": "Gifts",
+    "price": 45.00,
+    "age_range": "0-6 months",
+    "description": "Breathable muslin swaddles.",
+    "tags": ["gifts", "swaddle", "blanket"]
+  },
+  {
+    "id": "p_042",
+    "name": "Milestone Baby Photo Cards",
+    "category": "Gifts",
+    "price": 19.50,
+    "age_range": "0-1 year",
+    "description": "Capture baby's first year milestones.",
+    "tags": ["gifts", "photography", "milestones"]
+  },
+  {
+    "id": "p_043",
+    "name": "Boppy Original Nursing Pillow",
+    "category": "Gifts",
+    "price": 40.00,
+    "age_range": "0-1 year",
+    "description": "Ergonomic support for nursing.",
+    "tags": ["gifts", "maternity", "nursing"]
+  },
+  {
+    "id": "p_044",
+    "name": "FridaBaby Breatheeasy Kit",
+    "category": "Gifts",
+    "price": 25.00,
+    "age_range": "0+ years",
+    "description": "Essential sick day kit for babies.",
+    "tags": ["gifts", "health", "care"]
+  },
+  {
+    "id": "p_045",
+    "name": "Halo SleepSack Wearable Blanket",
+    "category": "Gifts", "price": 22.00, "age_range": "0-6 months", "description": "Safe wearable blanket for sleep.",
+    "tags": ["gifts", "sleep", "swaddle"]
+  },
+  {
+    "id": "p_046",
+    "name": "Baby Brezza Formula Pro",
+    "category": "Gifts", "price": 200.00, "age_range": "0-1 year", "description": "Automated formula dispenser and maker.",
+    "tags": ["gifts", "feeding", "appliance"]
+  },
+  {
+    "id": "p_047",
+    "name": "KeaBabies Baby Wrap Carrier",
+    "category": "Gifts", "price": 29.99, "age_range": "0-3 years", "description": "Ergonomic baby wrap carrier.", "tags": ["gifts", "carrier", "travel"]
+  },
+  {
+    "id": "p_048",
+    "name": "Owlet Dream Duo Baby Monitor",
+    "category": "Gifts", "price": 399.00, "age_range": "0-1 year", "description": "Smart baby monitor and sleep tracker sock.",
+    "tags": ["gifts", "monitor", "safety"]
+  },
+  {
+    "id": "p_049",
+    "name": "Diaper Genie Complete Pail",
+    "category": "Gifts", "price": 45.00, "age_range": "0-3 years", "description": "Odor-locking diaper disposal system.",
+    "tags": ["gifts", "nursery", "diapers"]
+  },
+  {
+    "id": "p_050",
+    "name": "Skip Hop Forma Diaper Backpack",
+    "category": "Gifts", "price": 70.00, "age_range": "Maternity", "description": "Stylish and functional diaper backpack.",
+    "tags": ["gifts", "maternity", "travel", "bag"]
+  }
+]
